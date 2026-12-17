@@ -1,0 +1,41 @@
+==================================================
+      WORKSHOP 3 : VEILLE TECHNOLOGIQUE
+==================================================
+
+1. Outils de veille (à ne pas confondre)
+- Portails scientifiques (Google Scholar, arXiv) : chercher des études.
+- Alertes (Google Alerts) : recevoir des notifications sur un mot-clé.
+- Agrégateur RSS (Feedly) : regrouper plusieurs sites au même endroit.
+- Newsletters : bulletins périodiques par e-mail.
+- Sources institutionnelles (OMS, Nature) : vérifier et remonter à la source originale.
+
+2. Source primaire vs secondaire
+- Primaire : étude originale, rapport officiel, donnée brute.
+- Secondaire : article de presse, blog ou résumé qui commente une source primaire.
+
+3. Mots-clés (Mini-défi)
+- Sous-groupe A (IA et éducation) : "generative AI" education / "IA générative" apprentissage étudiants.
+- Sous-groupe B (IA et santé) : "artificial intelligence" medical diagnosis / "IA" imagerie médicale limites.
+
+4. Vérifier une affirmation
+Affirmation : "L'IA générative améliore toujours les résultats des étudiants."
+Verdict : FAUX / TROP GÉNÉRAL.
+Raison : le mot "toujours" est excessif. Utilisée comme tuteur guidé, l'IA peut aider ; utilisée pour copier-coller des devoirs, elle nuit à l'apprentissage et propage des erreurs.
+
+5. Fiche de lecture type (à remplir par source)
+- Titre / Auteur / Date / Lien exact vérifié
+- Type : institutionnelle / scientifique / actualité / RSS
+- Idée principale : ce que dit la source en 2 lignes
+- Preuves : chiffres, étude ou rapport cité
+- Limites / biais : échantillon court, intérêt commercial, date ancienne
+- Vérification : recoupement avec une autre source indépendante
+
+6. Grille de fiabilité (/12)
+Autorité (/2) + Actualité (/2) + Exactitude (/2) + Pertinence (/2) + Objectivité (/2) + Vérifiabilité (/2).
+Rappel : une bonne note ne remplace jamais la lecture directe de la source.
+
+7. Synthèse comparative (structure en 4 points)
+- Ce qu'on sait : l'IA transforme les pratiques (éducation / santé) mais exige un encadrement humain.
+- Convergences : gain de temps et personnalisation, mais risques d'erreurs, biais et confidentialité.
+- Incertitudes : effets à long terme encore peu mesurés, évolution rapide des outils.
+- Conclusion prudente : l'IA est un outil d'assistance, pas un substitut à l'esprit critique ni au professionnel. 

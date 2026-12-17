@@ -1,0 +1,6 @@
+N°	Réponse	Pourquoi
+1	A	La GenAI crée du contenu nouveau (texte, image, code) ; l'IA classique classe ou prédit.
+2	B	Un LLM prédit le mot le plus probable à partir de ce qu'il a appris. Il ne comprend pas et ne vérifie pas.
+3	C	Un agent enchaîne seul plusieurs actions (recherche → résumé → vérification).
+4	B	Une référence inventée présentée avec assurance est une hallucination.
+5	B	La charte demande la transparence (mentionner l'usage de l'IA) et la vérification des informations.

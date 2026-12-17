@@ -1,0 +1,35 @@
+==================================================
+      WORKSHOP 2 : L'ART DU PROMPT
+==================================================
+
+1. Anatomie d'un bon prompt
+Formule : Rôle + Contexte + Tâche + Contraintes + Format
+Exemple V1 (mauvais) : "Explique le Machine Learning."
+Exemple V2 (bon) : "Tu es enseignant en informatique (Rôle). Pour des étudiants de L1 débutants (Contexte), explique le Machine Learning avec une définition et 2 exemples (Tâche). Langage simple, 150 mots max (Contraintes). Structure en 3 sous-titres (Format)."
+
+2. Mini-défi (exemples de V2)
+- Python : "Tu es enseignant. Explique Python à un L1 en 150 mots avec un code de 3 lignes. Format : définition, 3 usages, exemple."
+- Résumé : "Résume ce texte pour réviser en 120 mots max, sans rien inventer. Format : 1 phrase + 4 puces."
+- Projets IA : "Propose 5 mini-projets IA faisables en 3 semaines par un L1 en Python. Format : tableau."
+- Cybersécurité : "Explique la cybersécurité à un L1 en 180 mots avec 3 menaces et 3 bonnes pratiques. Format : tableau."
+
+3. Zero-shot vs Few-shot
+- Zero-shot (sans exemple) : "Je ne comprends pas les listes Python." -> Cas ambigu (constat / demande d'aide implicite).
+- Few-shot (avec exemples) : "Donne-moi un exemple de boucle while." -> Demande.
+- Commentaires :
+  * "Ce cours est très intéressant." -> Positif
+  * "Je n'ai rien compris." -> Négatif
+  * "Le cours commence à 9h." -> Neutre
+À retenir : le few-shot guide le format et le ton, mais ne garantit pas l'exactitude de la réponse.
+
+4. Auto-critique légère
+Prompt : "Analyse ta réponse (2 points forts, 2 faiblesses, 2 améliorations) puis propose une nouvelle version."
+Limite : c'est une aide à la forme, jamais une preuve de vérité.
+
+5. Gabarit réutilisable (Défi final : expliquer l'IA générative)
+"Tu es enseignant en IA. Public : étudiants de L1. Tâche : explique l'IA générative, sa différence avec l'IA classique, ses usages et limites. Contraintes : simple, 220 mots max, 2 exemples, 2 limites. Format : définition + tableau + puces. Vérification : n'invente aucune source ni chiffre."
+
+6. Bilan simple
+- J'ai appris que la précision du prompt change fortement la sortie.
+- Pour améliorer une réponse, je précise le rôle, le contexte, la tâche, les contraintes et le format.
+- Je dois toujours vérifier les faits, les chiffres et les liens.

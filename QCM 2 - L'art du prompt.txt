@@ -1,0 +1,11 @@
+N°	Réponse	Pourquoi
+1	C	Zero-shot = aucun exemple.
+2	B	Le contexte précise la situation et le public cible.
+3	C	Few-shot = instruction + plusieurs exemples.
+4	B	Le few-shot montre le comportement ou le format attendu. Il ne garantit pas que la réponse soit vraie.
+5	C	Elle cumule public (L1), longueur (150 mots) et nombre d'exemples (deux).
+6	B	On compare pour voir l'effet de chaque modification.
+7	C	L'auto-critique peut aider, mais il faut l'évaluer soi-même.
+8	C	Elle contient rôle, public, tâche, contraintes et format.
+9	B	De mauvais exemples orientent la réponse dans la mauvaise direction.
+10	C	Prompt → tester → évaluer → améliorer → vérifier.

@@ -1,0 +1,29 @@
+==================================================
+     WORKSHOP 4 : OUTILS, PLUGINS & PDF
+==================================================
+
+1. Activité 1 : Analyser un PDF
+Prompt : identifier problématique, objectifs, méthodologie, résultats, limites + numéros de page, sans rien inventer.
+Attendu : un tableau clair fidèle au texte original.
+
+2. Activité 2 : Extraire un tableau
+Prompt : colonnes (Méthode, Jeu de données, Métrique, Résultat, Page) en gardant les unités originales.
+Erreurs IA à vérifier : unités modifiées (0,84 vs 84 %), lignes inversées, arrondis non signalés, mauvais numéro de page.
+
+3. Activité 3 : Fiche de lecture scientifique
+Règle d'or : séparer clairement les FAITS de l'article (référence, méthode, résultats, limites des auteurs) de vos INTERPRÉTATIONS personnelles (questions, pistes d'approfondissement).
+
+4. Activité 4 : Vérifier les références
+Exemple (issus du Workshop 2) :
+- Brown et al. (2020) — NeurIPS 33 -> vérifier DOI / source en ligne.
+- NIST (2024) — NIST AI 600-1 -> DOI : 10.6028/NIST.AI.600-1 (à confirmer sur Crossref).
+Règle : si une référence est incomplète ou introuvable, ne pas la compléter de mémoire (risque d'hallucination).
+
+5. Outils, plugins et logiciels externes
+- Outil intégré : lire/résumer un PDF dans ChatGPT ou NotebookLM.
+- Plugin / connecteur : relier l'IA à un service externe.
+- Logiciel externe : Excel / Power Query (tableaux), Notion / OneNote (notes), Zotero (références), Crossref / PubMed (vérifier un DOI).
+
+6. Mini-défi & bilan (à retenir)
+Livrable PDF : résumé <= 150 mots + tableau (>= 5 données exactes) + fiche de lecture + 3 références (dont 1 vérifiée).
+Méthode : EXTRAIRE -> VÉRIFIER -> EXPLOITER.
